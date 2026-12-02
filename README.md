@@ -21,7 +21,7 @@ It's a single static page (`index.html`) with no build step. Images live in `ass
 
 4. Save, commit and push. Every "Buy now" button on the page will now open your payment link.
 
-Until a link is added, the buttons scroll to the pricing section.
+The page currently uses: https://selar.com/4qg2m29192
 
 ## Hosting
 

@@ -502,10 +502,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   // PAYMENT LINK: paste your Selar / Paystack / Flutterwave link
   // between the quotes below. Every "Buy now" button will use it.
   // ============================================================
-  const BUY_URL = "";
+  const BUY_URL = "https://selar.com/4qg2m29192";
 
   if (BUY_URL) {
-    document.querySelectorAll('[data-buy]').forEach(a => { a.href = BUY_URL; a.target = '_blank'; a.rel = 'noopener'; });
+    document.querySelectorAll(".buy").forEach(a => { a.href = BUY_URL; a.target = '_blank'; a.rel = 'noopener'; });
   }
 
   document.getElementById('yr').textContent = new Date().getFullYear();
