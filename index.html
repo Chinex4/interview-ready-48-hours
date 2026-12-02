@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Ready in 48 Hours | The Interview Prep Ebook by Chinex</title>
+<meta name="description" content="A step-by-step 48-hour system to help recent graduates, unemployed professionals and career changers answer interview questions confidently. 135 pages, 16 printable worksheets, PDF + Word. ₦5,000.">
+<meta property="og:title" content="Interview Ready in 48 Hours">
+<meta property="og:description" content="Walk into your next interview prepared. A 48-hour, step-by-step system with frameworks, real examples and 16 printable worksheets.">
+<meta property="og:image" content="assets/cover.jpg">
+<meta property="og:type" content="product">
+<meta name="theme-color" content="#1B3358">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231B3358'/><text x='32' y='43' font-family='Georgia' font-weight='700' font-size='30' fill='%232BB39B' text-anchor='middle'>48</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #1B3358; --navy-deep: #12243F; --teal: #0E7C6B; --mint: #2BB39B; --mint-soft: #E3F4EF;
+  --cream: #FBF7F0; --peach: #FDEBDD; --coral: #E8783A; --coral-deep: #D0632A;
+  --ink: #1E2430; --muted: #5B6472; --line: #E6E1D8; --white: #fff;
+  --radius: 20px; --shadow: 0 18px 50px -20px rgba(27, 51, 88, 0.35);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; font-size: 17px; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.15; color: var(--navy); letter-spacing: -0.01em; }
+h2 { font-size: clamp(30px, 4.2vw, 44px); margin-bottom: 14px; }
+.eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+.lead { font-size: 19px; color: var(--muted); max-width: 640px; }
+.center { text-align: center; }
+.center .lead { margin-inline: auto; }
+section { padding: 96px 0; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--coral); color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 17px 30px; border-radius: 999px; box-shadow: 0 10px 24px -10px rgba(232, 120, 58, 0.8); transition: transform .15s ease, background .15s ease, box-shadow .15s ease; border: 0; cursor: pointer; }
+.btn:hover { background: var(--coral-deep); transform: translateY(-2px); box-shadow: 0 14px 28px -10px rgba(232, 120, 58, 0.9); }
+.btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.btn svg { width: 18px; height: 18px; }
+.btn.small { padding: 11px 20px; font-size: 15px; }
+.btn.ghost { background: transparent; color: var(--navy); box-shadow: inset 0 0 0 2px var(--navy); }
+.btn.ghost:hover { background: var(--navy); color: #fff; }
+
+/* Nav */
+nav { position: sticky; top: 0; z-index: 20; background: rgba(251, 247, 240, 0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+nav.scrolled { border-bottom-color: var(--line); }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); text-decoration: none; }
+.brand .mark { width: 34px; height: 34px; border-radius: 9px; background: var(--navy); color: var(--mint); font-family: Fraunces, Georgia, serif; font-weight: 700; display: grid; place-items: center; font-size: 15px; }
+
+/* Hero */
+.hero { padding: 56px 0 96px; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -160px; top: -120px; background: radial-gradient(circle, var(--peach) 0%, rgba(253,235,221,0) 70%); z-index: -1; }
+.hero::after { content: ""; position: absolute; width: 520px; height: 520px; left: -200px; bottom: -200px; background: radial-gradient(circle, var(--mint-soft) 0%, rgba(227,244,239,0) 70%); z-index: -1; }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+.pill { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); padding: 7px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--teal); margin-bottom: 22px; }
+.pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px var(--mint-soft); }
+.hero h1 { font-size: clamp(40px, 6vw, 66px); margin-bottom: 20px; }
+.hero h1 em { font-style: normal; color: var(--teal); position: relative; white-space: nowrap; }
+.hero h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 12px; background: var(--peach); z-index: -1; border-radius: 4px; }
+.hero .lead { margin-bottom: 30px; }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 22px; }
+.price-tag { display: flex; flex-direction: column; line-height: 1.2; }
+.price-tag strong { font-family: Fraunces, Georgia, serif; font-size: 30px; color: var(--navy); }
+.price-tag span { font-size: 14px; color: var(--muted); }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.stat { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 14px; color: var(--muted); }
+.stat b { display: block; font-size: 20px; color: var(--navy); font-family: Fraunces, Georgia, serif; }
+
+/* Book mockup */
+.book-stage { perspective: 1600px; display: grid; place-items: center; position: relative; }
+.book { width: min(360px, 80vw); aspect-ratio: 210 / 297; position: relative; transform: rotateY(-18deg) rotateX(4deg); transform-style: preserve-3d; transition: transform .6s cubic-bezier(.2,.7,.2,1); animation: float 6s ease-in-out infinite; }
+.book-stage:hover .book { transform: rotateY(-6deg) rotateX(2deg); }
+.book img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px 10px 10px 4px; box-shadow: 30px 40px 60px -20px rgba(18, 36, 63, 0.55), 0 2px 4px rgba(0,0,0,.2); }
+.book::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 18px; background: linear-gradient(90deg, rgba(255,255,255,.18), rgba(0,0,0,.25) 40%, rgba(255,255,255,.08)); border-radius: 4px 0 0 4px; z-index: 2; }
+.book::after { content: ""; position: absolute; top: 6px; bottom: 6px; right: -16px; width: 16px; background: repeating-linear-gradient(0deg, #f4f1ea 0 2px, #e2ddd2 2px 3px); transform: rotateY(90deg); transform-origin: left; border-radius: 0 3px 3px 0; }
+@keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+.badge { position: absolute; background: #fff; border-radius: 14px; padding: 10px 14px; box-shadow: var(--shadow); font-size: 14px; font-weight: 600; color: var(--navy); display: flex; align-items: center; gap: 8px; z-index: 3; }
+.badge .ic { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--mint-soft); color: var(--teal); }
+.badge.b1 { left: -22px; top: 58%; }
+.badge.b2 { right: -14px; bottom: 9%; }
+.badge.b2 .ic { background: var(--peach); color: var(--coral-deep); }
+
+/* Pain */
+.pain { background: var(--navy); color: #fff; border-radius: 36px; margin: 0 16px; }
+.pain h2 { color: #fff; }
+.pain .lead { color: #C9D4E5; }
+.pain .eyebrow { color: var(--mint); }
+.pain-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 44px; }
+.pain-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 24px 26px; display: flex; gap: 16px; }
+.pain-card .q { font-family: Fraunces, Georgia, serif; font-size: 44px; line-height: .8; color: var(--mint); }
+.pain-card p { color: #E6ECF5; }
+.pain-card p b { color: #fff; }
+.pain-foot { margin-top: 40px; font-size: 19px; color: #E6ECF5; max-width: 720px; }
+.pain-foot b { color: var(--mint); }
+
+/* Audience */
+.cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 46px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.card .ic { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 18px; background: var(--mint-soft); color: var(--teal); }
+.card .ic svg { width: 26px; height: 26px; }
+.card:nth-child(2) .ic { background: var(--peach); color: var(--coral-deep); }
+.card:nth-child(3) .ic { background: #E9EEF6; color: var(--navy); }
+.card h3 { font-size: 22px; margin-bottom: 10px; }
+.card p { color: var(--muted); font-size: 16px; }
+
+/* Timeline */
+.plan { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.days { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 48px; }
+.day { border-radius: 26px; padding: 30px; background: var(--cream); border: 1px solid var(--line); }
+.day-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 20px; }
+.day-head h3 { font-size: 26px; }
+.day-head span { font-size: 14px; font-weight: 600; color: var(--teal); background: var(--mint-soft); padding: 5px 12px; border-radius: 999px; }
+.day:nth-child(2) .day-head span { color: var(--coral-deep); background: var(--peach); }
+.step { display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 14px 0; border-top: 1px dashed var(--line); }
+.step:first-of-type { border-top: 0; }
+.step .n { width: 44px; height: 44px; border-radius: 12px; background: var(--navy); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 15px; }
+.step h4 { font-size: 17px; color: var(--navy); margin-bottom: 2px; }
+.step p { font-size: 15px; color: var(--muted); }
+.note-12 { margin-top: 26px; text-align: center; color: var(--muted); }
+.note-12 b { color: var(--navy); }
+
+/* Inside */
+.inside-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 46px; }
+.feat { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; gap: 14px; align-items: flex-start; }
+.feat .chk { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--mint); color: #fff; display: grid; place-items: center; }
+.feat .chk svg { width: 16px; height: 16px; }
+.feat h4 { font-size: 17px; color: var(--navy); margin-bottom: 4px; }
+.feat p { font-size: 15px; color: var(--muted); }
+
+/* Peek */
+.peek { background: linear-gradient(180deg, var(--cream), #F3ECE1); }
+.peek-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 48px; align-items: start; }
+.peek-item { text-align: center; }
+.peek-item figure { background: #fff; border-radius: 14px; padding: 10px; box-shadow: var(--shadow); transition: transform .25s; cursor: zoom-in; }
+.peek-item:nth-child(1) figure { transform: rotate(-2deg); }
+.peek-item:nth-child(3) figure { transform: rotate(2deg); }
+.peek-item figure:hover { transform: rotate(0) scale(1.03); }
+.peek-item img { border-radius: 6px; border: 1px solid var(--line); }
+.peek-item figcaption { margin-top: 16px; font-weight: 600; color: var(--navy); }
+.peek-item small { display: block; color: var(--muted); font-weight: 400; font-size: 14px; }
+.lightbox { position: fixed; inset: 0; background: rgba(18, 36, 63, 0.85); display: none; place-items: center; z-index: 50; padding: 24px; cursor: zoom-out; }
+.lightbox.open { display: grid; }
+.lightbox img { max-height: 92vh; width: auto; border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+
+/* Before/after */
+.ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 46px; }
+.ba { border-radius: 24px; padding: 30px; position: relative; }
+.ba.before { background: #FBEDEA; border: 1px solid #F1D2CC; }
+.ba.after { background: var(--mint-soft); border: 1px solid #C5E7DE; }
+.ba .tag { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
+.ba.before .tag { background: #A8322A; color: #fff; }
+.ba.after .tag { background: var(--teal); color: #fff; }
+.ba blockquote { font-size: 16px; color: var(--ink); }
+.ba .score { margin-top: 18px; font-size: 14px; font-weight: 600; display: flex; gap: 10px; align-items: center; }
+.meter { flex: 1; height: 8px; border-radius: 99px; background: rgba(0,0,0,.08); overflow: hidden; }
+.meter i { display: block; height: 100%; border-radius: 99px; }
+.ba.before .meter i { width: 40%; background: #A8322A; }
+.ba.after .meter i { width: 90%; background: var(--teal); }
+.ba-q { text-align: center; margin-top: 34px; font-family: Fraunces, Georgia, serif; font-size: 22px; color: var(--navy); }
+.ba-q-label { text-align: center; margin-top: 30px; color: var(--muted); font-size: 15px; }
+.ba-q-label b { color: var(--navy); }
+
+/* Honest */
+.honest-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+.honest-box { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 30px; }
+.honest-box h3 { font-size: 22px; margin-bottom: 16px; display: flex; gap: 10px; align-items: center; }
+.honest-box ul { list-style: none; display: grid; gap: 12px; }
+.honest-box li { display: flex; gap: 12px; color: var(--muted); }
+.honest-box li::before { content: ""; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; margin-top: 2px; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 13px no-repeat; }
+.honest-box.wont li::before { background: #E9EEF6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235B6472' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center / 11px no-repeat; }
+
+/* Pricing */
+.pricing { padding-top: 40px; }
+.price-card { background: var(--navy); color: #fff; border-radius: 36px; display: grid; grid-template-columns: 0.8fr 1.2fr; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(18,36,63,.6); }
+.price-visual { background: radial-gradient(circle at 30% 30%, #26457A, var(--navy-deep)); display: grid; place-items: center; padding: 48px; }
+.price-visual img { width: min(260px, 100%); border-radius: 4px 10px 10px 4px; box-shadow: 20px 30px 50px -10px rgba(0,0,0,.6); transform: rotate(-4deg); }
+.price-body { padding: 52px 52px 48px; }
+.price-body .eyebrow { color: var(--mint); }
+.price-body h2 { color: #fff; font-size: clamp(28px, 3.4vw, 38px); }
+.amount { display: flex; align-items: baseline; gap: 12px; margin: 18px 0 6px; }
+.amount strong { font-family: Fraunces, Georgia, serif; font-size: 64px; line-height: 1; }
+.amount span { color: #C9D4E5; }
+.price-sub { color: #C9D4E5; margin-bottom: 26px; }
+.incl { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; margin-bottom: 32px; }
+.incl li { display: flex; gap: 10px; font-size: 15px; color: #E6ECF5; }
+.incl li::before { content: "✓"; color: var(--mint); font-weight: 700; }
+.price-body .btn { width: 100%; font-size: 18px; padding: 19px; }
+.secure { margin-top: 14px; font-size: 14px; color: #A9B7CC; text-align: center; }
+
+/* FAQ */
+.faq-list { max-width: 780px; margin: 44px auto 0; display: grid; gap: 14px; }
+details { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 4px 24px; transition: box-shadow .2s; }
+details[open] { box-shadow: var(--shadow); }
+summary { cursor: pointer; list-style: none; font-weight: 600; color: var(--navy); padding: 18px 0; display: flex; justify-content: space-between; gap: 16px; font-size: 17px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 26px; line-height: 1; color: var(--teal); transition: transform .2s; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { color: var(--muted); padding-bottom: 20px; }
+
+/* Final CTA + footer */
+.final { text-align: center; padding: 90px 0 110px; }
+.final h2 { max-width: 720px; margin-inline: auto; }
+.final .lead { margin: 0 auto 32px; }
+footer { border-top: 1px solid var(--line); padding: 30px 0; font-size: 14px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+/* Mobile buy bar */
+.mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #fff; border-top: 1px solid var(--line); padding: 12px 16px; display: none; align-items: center; justify-content: space-between; gap: 12px; transform: translateY(110%); transition: transform .3s; box-shadow: 0 -10px 30px -15px rgba(0,0,0,.25); }
+.mbar.show { transform: translateY(0); }
+.mbar strong { font-family: Fraunces, Georgia, serif; color: var(--navy); font-size: 22px; display: block; line-height: 1.1; }
+.mbar small { color: var(--muted); font-size: 12px; }
+
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 920px) {
+  section { padding: 72px 0; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 48px; }
+  .hero { padding-top: 32px; }
+  .book-stage { order: -1; }
+  .book { width: min(260px, 64vw); }
+  .cards3, .inside-grid, .peek-row { grid-template-columns: 1fr; }
+  .peek-row { max-width: 420px; margin-inline: auto; }
+  .pain-grid, .days, .ba-grid, .honest-grid { grid-template-columns: 1fr; }
+  .pain { margin: 0 10px; border-radius: 28px; }
+  .price-card { grid-template-columns: 1fr; border-radius: 28px; }
+  .price-visual { padding: 36px 36px 10px; background: transparent; }
+  .price-body { padding: 30px 26px 34px; }
+  .incl { grid-template-columns: 1fr; }
+  .mbar { display: flex; }
+  nav .btn.small { display: none; }
+  body { padding-bottom: 76px; }
+}
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  .badge { font-size: 12px; padding: 8px 10px; }
+  .badge .ic { width: 22px; height: 22px; }
+  .day, .card, .ba, .honest-box { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">48</span> Interview Ready</a>
+    <a class="btn small buy" href="#pricing">Get the ebook · ₦5,000</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="dot"></span>For graduates, job seekers &amp; career changers</span>
+      <h1>Walk into your next interview <em>prepared</em>, not panicking.</h1>
+      <p class="lead">Interview Ready in 48 Hours is a step-by-step system that shows you what interviewers are really scoring, how to build answers from your own experience, and how to practise until they sound natural. You can do it in a weekend.</p>
+      <div class="cta-row">
+        <a class="btn buy" href="#pricing">Get instant access
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <div class="price-tag"><strong>₦5,000</strong><span>One-time payment · PDF + Word</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>8</b>focused sessions</div>
+        <div class="stat"><b>16</b>printable worksheets</div>
+        <div class="stat"><b>135</b>pages</div>
+        <div class="stat"><b>100</b>practice questions</div>
+      </div>
+    </div>
+    <div class="book-stage">
+      <div class="book"><img src="assets/cover.jpg" alt="Interview Ready in 48 Hours ebook cover" width="778" height="1100"></div>
+      <div class="badge b1"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>48-hour plan</div>
+      <div class="badge b2"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span>Checklists included</div>
+    </div>
+  </div>
+</header>
+
+<section class="pain reveal">
+  <div class="wrap">
+    <span class="eyebrow">Sound familiar?</span>
+    <h2>You got the interview invite. Now the nerves kick in.</h2>
+    <p class="lead">Most entry-level candidates don't lose interviews because they lack potential. They lose because they walk in unprepared for questions they could have seen coming.</p>
+    <div class="pain-grid">
+      <div class="pain-card"><span class="q">“</span><p>Your mind goes blank at <b>"Tell me about yourself"</b>, so you end up reciting your CV.</p></div>
+      <div class="pain-card"><span class="q">“</span><p>You say <b>"I'm hardworking and a team player"</b>, but you have no story to prove it.</p></div>
+      <div class="pain-card"><span class="q">“</span><p>You dread being asked about <b>the gap in your CV</b>, your grades or why you're switching careers.</p></div>
+      <div class="pain-card"><span class="q">“</span><p>When they ask <b>"What's your salary expectation?"</b>, you either undersell yourself or freeze.</p></div>
+    </div>
+    <p class="pain-foot">The good news: interviewers mostly score <b>structure and evidence</b>, and both can be prepared. This guide shows you how in 48 hours.</p>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Who it's for</span>
+    <h2>Made for people starting (or restarting) their careers</h2>
+    <p class="lead">Written for the Nigerian job market, and useful for international and remote roles too.</p>
+  </div>
+  <div class="wrap cards3">
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+      <h3>Recent graduates &amp; NYSC members</h3>
+      <p>Turn your SIWES, PPA, CDS, final-year project and side hustles into proof that you can do the job.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></div>
+      <h3>Unemployed professionals</h3>
+      <p>Explain layoffs and CV gaps calmly and briefly, then rebuild the confidence to sell your experience again.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-6"/><path d="M14 9h6v6"/></svg></div>
+      <h3>Career changers</h3>
+      <p>Translate teaching, banking, nursing or business experience into the language of your new field.</p>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap center reveal">
+    <span class="eyebrow">The 48-hour plan</span>
+    <h2>Eight focused sessions. Two days. One clear path.</h2>
+    <p class="lead">Each session has one outcome, a short lesson, real examples, a timed exercise, a worksheet and a checklist, so you always know what to do next.</p>
+  </div>
+  <div class="wrap days">
+    <div class="day reveal">
+      <div class="day-head"><h3>Day 1</h3><span>Build your content</span></div>
+      <div class="step"><div class="n">01</div><div><h4>Decode the job and the company</h4><p>Find the 5 skills this employer wants most, and research the company in 45 minutes.</p></div></div>
+      <div class="step"><div class="n">02</div><div><h4>Build your story bank</h4><p>Pull 8 to 10 true stories from school, NYSC, work and life that prove your skills.</p></div></div>
+      <div class="step"><div class="n">03</div><div><h4>Master the opening questions</h4><p>"Tell me about yourself," "Why us?", strengths and weaknesses, each under 2 minutes.</p></div></div>
+      <div class="step"><div class="n">04</div><div><h4>Answer behavioural questions</h4><p>Use STAR to turn any "Tell me about a time…" into a clear, scored answer.</p></div></div>
+    </div>
+    <div class="day reveal">
+      <div class="day-head"><h3>Day 2</h3><span>Sharpen &amp; practise</span></div>
+      <div class="step"><div class="n">05</div><div><h4>Handle difficult questions</h4><p>CV gaps, "no experience," career changes, salary in Naira and awkward personal questions.</p></div></div>
+      <div class="step"><div class="n">06</div><div><h4>Practise like it's real</h4><p>Record yourself, run a mock interview, then fix your top 3 weak spots. Includes a video-call and power backup plan.</p></div></div>
+      <div class="step"><div class="n">07</div><div><h4>Questions, closing &amp; logistics</h4><p>Smart questions to ask, a strong closing line, what to wear and how to beat the traffic.</p></div></div>
+      <div class="step"><div class="n">08</div><div><h4>Final rehearsal &amp; follow-up</h4><p>A 45-minute run-through, nerve management, and thank-you and follow-up emails.</p></div></div>
+    </div>
+  </div>
+  <p class="wrap note-12 reveal">Interview tomorrow? There's a <b>12-hour emergency route</b> inside too.</p>
+</section>
+
+<section id="inside">
+  <div class="wrap center reveal">
+    <span class="eyebrow">What's inside</span>
+    <h2>Everything you need, in one guide</h2>
+  </div>
+  <div class="wrap inside-grid">
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>9 answer frameworks</h4><p>Ready structures for every question type, plus a "which framework?" chart.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>Weak vs. strong answers</h4><p>See exactly what separates a forgettable answer from a high-scoring one.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>4 full interview walkthroughs</h4><p>Graduate, unemployed professional, career changer and an HR phone screen, with coach's notes.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>16 printable worksheets</h4><p>Story bank, STAR planner, salary research, mock interview scoring and more.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>Daily checklists</h4><p>Tick-lists for every session, the night before, the morning of and video setup.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>5 email templates</h4><p>Thank-you, follow-up, accept, decline and request-feedback emails, ready to personalise.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>100-question bank</h4><p>The questions you're most likely to face, each matched to the right framework.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>Transferable skills translator</h4><p>Turn 15 common past roles into language your new employer understands.</p></div></div>
+    <div class="feat reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h4>The 2-hour reuse plan</h4><p>Prepare for your next interview in 2 hours instead of starting from zero.</p></div></div>
+  </div>
+</section>
+
+<section class="peek" id="peek">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Take a peek</span>
+    <h2>Clean, practical and easy to follow</h2>
+    <p class="lead">Tap any page to see it up close.</p>
+  </div>
+  <div class="wrap peek-row">
+    <div class="peek-item reveal"><figure><img src="assets/preview-research.jpg" alt="Sample page: company research in 45 minutes" loading="lazy"></figure><figcaption>Step-by-step lessons<small>Research any company in 45 minutes</small></figcaption></div>
+    <div class="peek-item reveal"><figure><img src="assets/preview-answers.jpg" alt="Sample page: strong example answers" loading="lazy"></figure><figcaption>Real example answers<small>For graduates, job seekers and career changers</small></figcaption></div>
+    <div class="peek-item reveal"><figure><img src="assets/preview-worksheet.jpg" alt="Sample page: salary research worksheet" loading="lazy"></figure><figcaption>Printable worksheets<small>Including salary research in Naira</small></figcaption></div>
+  </div>
+</section>
+
+<section id="example">
+  <div class="wrap center reveal">
+    <span class="eyebrow">See the difference</span>
+    <h2>Same person. Same experience. Better answer.</h2>
+  </div>
+  <p class="ba-q-label reveal">The question: <b>"Tell me about a time you solved a problem."</b></p>
+  <div class="wrap ba-grid">
+    <div class="ba before reveal">
+      <span class="tag">Before</span>
+      <blockquote>"Okay, um, there are many times I've solved problems. I'm always the one my friends come to when they have issues. Even during NYSC, there were many problems at the hospital and I helped to solve them. Like the files, they were not well arranged, so I helped to arrange them better. So yes, I'm a natural problem-solver."</blockquote>
+      <div class="score">Vague <span class="meter"><i></i></span> 2/5</div>
+    </div>
+    <div class="ba after reveal">
+      <span class="tag">After</span>
+      <blockquote>"During NYSC, patient files at my hospital were stored by year only, so finding one could take 40 minutes. I spent two weeks observing where the delays happened, then proposed an Excel index to my supervisor. Once she approved it, I entered about 3,000 records and labelled every box to match. Retrieval time dropped to under 10 minutes, and I was asked to train the next corps member to keep it running."</blockquote>
+      <div class="score">Specific <span class="meter"><i></i></span> 4–5/5</div>
+    </div>
+  </div>
+  <p class="wrap ba-q reveal">He didn't get more experience in 48 hours. He learned how to present the experience he had.</p>
+</section>
+
+<section class="plan" id="honest">
+  <div class="wrap center reveal">
+    <span class="eyebrow">An honest promise</span>
+    <h2>What this guide will and won't do</h2>
+  </div>
+  <div class="wrap honest-grid">
+    <div class="honest-box reveal">
+      <h3>It will</h3>
+      <ul>
+        <li>Show you what interviewers are actually listening for</li>
+        <li>Help you build clear, honest answers from your own experience</li>
+        <li>Give you a practice method to find and fix weak spots before the real thing</li>
+        <li>Give you tools you can reuse for every interview you attend</li>
+      </ul>
+    </div>
+    <div class="honest-box wont reveal">
+      <h3>It won't</h3>
+      <ul>
+        <li>Guarantee you a job. No guide honestly can.</li>
+        <li>Hand you scripts to memorise word for word</li>
+        <li>Do the practice for you. The results come from doing the exercises.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="price-card reveal">
+      <div class="price-visual"><img src="assets/cover.jpg" alt="Interview Ready in 48 Hours ebook" loading="lazy"></div>
+      <div class="price-body">
+        <span class="eyebrow">Get instant access</span>
+        <h2>Interview Ready in 48 Hours</h2>
+        <div class="amount"><strong>₦5,000</strong><span>one-time</span></div>
+        <p class="price-sub">Pay once, then reuse the system and worksheets for every interview after this one.</p>
+        <ul class="incl">
+          <li>135-page ebook (PDF)</li>
+          <li>Editable Word version</li>
+          <li>8-session, 48-hour plan</li>
+          <li>12-hour emergency route</li>
+          <li>16 printable worksheets</li>
+          <li>9 answer frameworks</li>
+          <li>4 full interview walkthroughs</li>
+          <li>100-question practice bank</li>
+          <li>Checklists for every session</li>
+          <li>5 ready-to-use email templates</li>
+        </ul>
+        <a class="btn buy" data-buy href="#pricing">Buy now for ₦5,000
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="secure">Instant download after payment · Read on phone, tablet or laptop</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Questions</span>
+    <h2>Frequently asked questions</h2>
+  </div>
+  <div class="wrap faq-list">
+    <details class="reveal"><summary>How do I get the ebook after paying?</summary><p>After payment, you'll get access to download the PDF and Word files straight away. You can read them on your phone, tablet or laptop, and print the worksheets.</p></details>
+    <details class="reveal"><summary>My interview is tomorrow. Is it too late?</summary><p>No. The guide includes a 12-hour emergency route that tells you exactly which parts to do first, and still leaves time for a full night's sleep.</p></details>
+    <details class="reveal"><summary>I have very little work experience. Will this still help?</summary><p>Yes, that's who it was written for. Session 2 shows you how to find real evidence in your NYSC, SIWES, final-year project, campus roles, side hustles and volunteering.</p></details>
+    <details class="reveal"><summary>Does it work for any industry?</summary><p>Yes. The examples cover banking, FMCG, logistics, tech, customer success and more, and the frameworks work for any entry-level role, in Nigeria or abroad.</p></details>
+    <details class="reveal"><summary>Does it cover video and phone interviews?</summary><p>Yes. There's a full video interview setup guide (camera, light, sound, and power and data backups), plus tips for recorded one-way video interviews and HR phone screens.</p></details>
+    <details class="reveal"><summary>Will this guarantee I get the job?</summary><p>No, and be careful of anything that promises that. Hiring depends on many things outside your control. What this guide does is make sure you walk in as prepared as you can possibly be.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Your next interview could be your best one yet.</h2>
+    <p class="lead">Give yourself 48 hours. Walk in knowing your stories, your answers and your plan.</p>
+    <a class="btn buy" href="#pricing">Get Interview Ready for ₦5,000
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Chinex. All rights reserved.</span>
+    <span>Interview Ready in 48 Hours</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <div><strong>₦5,000</strong><small>PDF + Word · 16 worksheets</small></div>
+  <a class="btn small buy" data-buy href="#pricing">Buy now</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Page preview"><img alt=""></div>
+
+<script>
+  // ============================================================
+  // PAYMENT LINK: paste your Selar / Paystack / Flutterwave link
+  // between the quotes below. Every "Buy now" button will use it.
+  // ============================================================
+  const BUY_URL = "";
+
+  if (BUY_URL) {
+    document.querySelectorAll('[data-buy]').forEach(a => { a.href = BUY_URL; a.target = '_blank'; a.rel = 'noopener'; });
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const nav = document.getElementById('nav');
+  const mbar = document.getElementById('mbar');
+  const pricing = document.getElementById('pricing');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', scrollY > 10);
+    const r = pricing.getBoundingClientRect();
+    const inPricing = r.top < innerHeight && r.bottom > 0;
+    mbar.classList.toggle('show', scrollY > 500 && !inPricing);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const lb = document.getElementById('lightbox');
+  document.querySelectorAll('.peek-item figure').forEach(f => f.addEventListener('click', () => {
+    const img = f.querySelector('img');
+    lb.querySelector('img').src = img.src; lb.querySelector('img').alt = img.alt;
+    lb.classList.add('open');
+  }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>
